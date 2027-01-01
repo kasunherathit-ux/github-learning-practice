@@ -8,3 +8,10 @@ This repository is for learning Git and GitHub.
 - GitHub repositories
 - Commits and branches
 - Push and pull
+
+## What I am learning
+
+- Git and GitHub
+- Version control
+- Branching and merging
+- Project collaborationgit status
