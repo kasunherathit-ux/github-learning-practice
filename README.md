@@ -15,3 +15,5 @@ This repository is for learning Git and GitHub.
 - Version control
 - Branching and merging
 - Project collaborationgit status
+
+I am learning Git using VS Code Source Control.
