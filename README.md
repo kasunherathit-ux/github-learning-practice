@@ -17,3 +17,4 @@ This repository is for learning Git and GitHub.
 - Project collaborationgit status
 
 I am learning Git using VS Code Source Control.
+I can use Git and Github through vs code
